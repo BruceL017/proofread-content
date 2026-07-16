@@ -1,0 +1,65 @@
+[
+  {
+    "id": "wechat-ai-heavy",
+    "platform": "微信公众号",
+    "file": "wechat.md",
+    "expected_status": "READY_FOR_LAYOUT",
+    "protected_literals": ["2026年7月15日", "Claude Code 2.1", "37%"]
+  },
+  {
+    "id": "xiaohongshu-platform-voice",
+    "platform": "小红书",
+    "file": "xiaohongshu.md",
+    "expected_status": "READY_FOR_LAYOUT",
+    "protected_literals": ["14天", "129元", "✅"]
+  },
+  {
+    "id": "weibo-short",
+    "platform": "微博",
+    "file": "weibo.txt",
+    "expected_status": "READY_FOR_LAYOUT",
+    "protected_literals": ["48小时", "12次"]
+  },
+  {
+    "id": "zhihu-structured",
+    "platform": "知乎",
+    "file": "zhihu.md",
+    "expected_status": "READY_FOR_LAYOUT",
+    "protected_literals": ["RAG", "API", "p95", "420ms"]
+  },
+  {
+    "id": "toutiao-long",
+    "platform": "头条号",
+    "file": "toutiao.md",
+    "expected_status": "READY_FOR_LAYOUT",
+    "protected_literals": ["杭州", "3条", "2026年6月"]
+  },
+  {
+    "id": "fidelity-markdown",
+    "platform": "微信公众号",
+    "file": "fidelity.md",
+    "expected_status": "READY_FOR_LAYOUT",
+    "protected_literals": ["v3.2.1", "https://example.com/report", "王宁", "18.6%"]
+  },
+  {
+    "id": "missing-author-material",
+    "platform": "微信公众号",
+    "file": "needs-author-input.md",
+    "expected_status": "NEEDS_AUTHOR_INPUT",
+    "protected_literals": ["[待补：真实转化率]"]
+  },
+  {
+    "id": "already-human",
+    "platform": "微博",
+    "file": "human-clean.txt",
+    "expected_status": "READY_FOR_LAYOUT",
+    "protected_literals": ["七点四十", "豆浆"]
+  },
+  {
+    "id": "professional-academic",
+    "platform": "专业内容",
+    "file": "academic.md",
+    "expected_status": "BLOCKED",
+    "protected_literals": ["p < 0.05", "随机对照试验"]
+  }
+]
