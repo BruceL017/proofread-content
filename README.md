@@ -1,5 +1,7 @@
 # proofread-content
 
+**简体中文** | [English](README_EN.md)
+
 `proofread-content` 是一个可独立安装的 Agent Skill，对已经成稿的简体中文自媒体内容执行三轮审校，
 去除模板化 AI 表达，并交付可以直接进入排版流程的净稿。
 
@@ -8,9 +10,10 @@
 
 ## 安装
 
-在 `/Users/hkd-xiaobei/Documents/context-skills` 下运行：
+在希望保存仓库的父目录下运行：
 
 ```bash
+git clone https://github.com/BruceL017/proofread-content.git
 npx skills add ./proofread-content -g -a codex -s proofread-content -y
 ```
 
