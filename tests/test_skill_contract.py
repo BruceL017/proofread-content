@@ -13,7 +13,6 @@ HUMANIZER = (SKILL_ROOT / "references/humanizer-zh-24.md").read_text(
 PLATFORMS = (SKILL_ROOT / "references/platform-registers.md").read_text(
     encoding="utf-8"
 )
-VOICE = (SKILL_ROOT / "references/voice-samples.md").read_text(encoding="utf-8")
 AGENT = (SKILL_ROOT / "agents/openai.yaml").read_text(encoding="utf-8")
 
 
@@ -70,7 +69,7 @@ class SkillContractTests(unittest.TestCase):
             "MUST 保持标题",
             "MUST 原样保留数字",
             "NEVER 发明数字",
-            "NEVER 从代表作中搬运事实",
+            "当前原稿体现的作者声口",
             "不得跨小节搬段",
             "PRESERVATION_LEDGER",
             "HUMANIZER_LEDGER",
@@ -157,11 +156,11 @@ class SkillContractTests(unittest.TestCase):
                 self.assertIn("platform=unknown", document.replace("`", ""))
                 self.assertIn("不写回文件", document)
 
-    def test_voice_samples_are_public_but_not_fact_sources(self):
-        self.assertIn("1-3 篇", VOICE)
-        self.assertIn("NEVER 从样稿搬运事实", VOICE)
-        self.assertIn("版权归 BruceL017 所有", VOICE)
-        self.assertIn("<!--", VOICE)
+    def test_voice_calibration_uses_the_current_draft_only(self):
+        self.assertFalse((SKILL_ROOT / "references/voice-samples.md").exists())
+        self.assertIn("从当前原稿提取高频用词", SKILL)
+        self.assertNotIn("代表作", SKILL)
+        self.assertNotIn("voice-samples", SKILL)
 
     def test_agent_metadata_is_callable(self):
         self.assertIn('display_name: "Proofread Content"', AGENT)

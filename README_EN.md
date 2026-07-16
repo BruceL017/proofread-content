@@ -41,18 +41,6 @@ You can also paste a complete draft. If it passes all gates, the pasted content 
 
 The final regression gate checks the title, heading hierarchy, core claims, position, facts, data, cases, quotations, links, and terminology. Numbers, percentages, dates, currency amounts, version numbers, and number-unit combinations retain their exact original representation; spaces are not inserted or removed merely for formatting consistency. Any issue that cannot be resolved without loss blocks the write-back.
 
-## Voice Samples
-
-Add one to three complete representative works by BruceL017 to:
-
-```text
-proofread-content/references/voice-samples.md
-```
-
-These samples are used only to infer sentence structure, rhythm, vocabulary, and punctuation preferences. They are never treated as a source of facts for the current draft.
-
 ## License
 
 The Skill, rules, and tests are licensed under the MIT License. See `NOTICE` for copyright and license notices covering Humanizer-zh and its English upstream project.
-
-`proofread-content/references/voice-samples.md` and any representative works added to it are excluded from the MIT License. They are publicly readable, copyright BruceL017, with all rights reserved.

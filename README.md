@@ -47,20 +47,7 @@ npx skills add ./proofread-content -g -a codex -s proofread-content -y
 数字、百分比、日期、金额、版本号和数字单位组合保持原文字面形式，不为统一排版插删空格。
 任何无法无损解决的问题都会阻止写回。
 
-## 代表作
-
-把 1-3 篇 BruceL017 本人的完整代表作放入：
-
-```text
-proofread-content/references/voice-samples.md
-```
-
-这些样稿只用于提取句式、节奏、词汇和标点偏好，不会作为当前文章的事实素材库。
-
 ## 许可
 
 Skill、规则和测试采用 MIT License。Humanizer-zh 与英文上游的版权和许可声明见
 `NOTICE`。
-
-`proofread-content/references/voice-samples.md` 及其中填入的代表作排除在 MIT 之外：
-公开可读，版权归 BruceL017 所有，保留全部权利。

@@ -15,7 +15,6 @@ class InstallLayoutTests(unittest.TestCase):
             "agents/openai.yaml",
             "references/humanizer-zh-24.md",
             "references/platform-registers.md",
-            "references/voice-samples.md",
             "LICENSE",
             "NOTICE",
         )
@@ -43,8 +42,8 @@ class InstallLayoutTests(unittest.TestCase):
         self.assertIn("Copyright (c) 2026 BruceL017", license_text)
         self.assertIn("Copyright (c) 2026 歸藏", notice)
         self.assertIn("Copyright (c) 2025 Siqi Chen", notice)
-        self.assertIn("voice-samples.md", notice)
-        self.assertIn("All rights reserved", notice)
+        self.assertNotIn("voice-samples.md", notice)
+        self.assertNotIn("All rights reserved", notice)
 
 
 if __name__ == "__main__":
